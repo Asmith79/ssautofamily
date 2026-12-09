@@ -1,0 +1,12 @@
+# S&S Auto Family
+
+> Two independent auto repair shops at one address in Chattanooga, Tennessee: S&S Auto Repair (domestic and Asian cars, trucks and SUVs) and S&S Bavarian Auto (BMW, Mercedes-Benz, Audi, MINI and Volkswagen).
+
+- Address: 6150 Enterprise Park Dr, Chattanooga, TN 37416
+- S&S Auto Repair: (423) 855-3436, Mon–Fri 7:30am–5:00pm, https://ssautorepair.com/
+- S&S Bavarian Auto: (423) 499-8800, Mon–Fri 8:00am–5:00pm, https://bavarian-auto.com/
+- Every vehicle gets a digital video inspection sent with the estimate.
+
+## Pages
+- [Home](https://ssautofamily.com/)
+- [Blog](https://ssautofamily.com/blog/)
